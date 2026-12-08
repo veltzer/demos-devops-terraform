@@ -160,7 +160,7 @@ The above should prompt you for your `student_alias` value. The final way in whi
 
 A related concept that we'll get into a bit more a little later is something called a local. Locals act like variables,
 in that they can be referenced from multiple locations, but locals can't take inputs like variables. Locals also allow for
-interpolation, like merging strings or basing a value on chained dependencies of locals. Locals act more similiarly to
+interpolation, like merging strings or basing a value on chained dependencies of locals. Locals act more similarly to
 the standard variable you might be working with in Python, for example. Here is an example:
 
 ```hcl

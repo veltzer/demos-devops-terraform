@@ -133,7 +133,7 @@ terraform init
 ```
 
 We should no longer see the warning during init. Let's look at just one other thing here that's related. Say a module does define
-a provider with some settings that we don't want. We do have another option to explictly pass a provider to a module by doing
+a provider with some settings that we don't want. We do have another option to explicitly pass a provider to a module by doing
 something like:
 
 ```hcl
@@ -161,7 +161,7 @@ module "example" {
 This particular example is defining the default provider for this module or terraform project with a region of us-west-1, but an
 alternate provider that can then be passed to the example module.
 
-OK, back to our main exercise though, as soon as you're done with your `init` command, we can move the acutal apply:
+OK, back to our main exercise though, as soon as you're done with your `init` command, we can move the actual apply:
 
 ```bash
 terraform apply

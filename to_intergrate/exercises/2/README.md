@@ -6,7 +6,7 @@ one independently. If you get stuck, refer to the terraform in the "solution" di
 
 There are many schools of thought on how to use variables to configure reusable terraform,
 but we will be exploring the core mechanics so that you as a student will understand the underlying processes
-that the various methods exploint
+that the various methods exploit
 
 ## Adding the variable stanza
 
@@ -92,7 +92,7 @@ This can be a useful method for secrets handling, or other automated use cases.
 
 A related concept that we will cover a little later is something called a local. Locals act like variables, in that they
 can be referenced from multiple locations, but locals can't take inputs like variables. Locals also allow for
-interpolation, like merging strings or basing value on chained dependencies of locals. Locals act more similiarly to
+interpolation, like merging strings or basing value on chained dependencies of locals. Locals act more similarly to
 the standard variable you might be working with in Python, for example. Here is an example:
 
 ```hcl
